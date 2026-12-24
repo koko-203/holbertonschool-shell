@@ -1,7 +1,7 @@
 # Shell, init files, variables and expansions
 
 - 0-alias: alias ls='rm -f *'
-- 1-hello_you: echo "hello $(whoami)"
+- 1-hello_you: echo "hello $USER"
 - 2-path: export PATH="$PATH:/action"
 - 3-paths: echo "$PATH" | tr ':' '\n' | grep -c .
 - 4-global_variables: printenv
